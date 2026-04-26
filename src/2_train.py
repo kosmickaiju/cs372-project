@@ -41,21 +41,17 @@ from torch.utils.data import DataLoader
 from torchvision import datasets, models, transforms
 from tqdm import tqdm
 
-# ── Config ────────────────────────────────────────────────────────────────────
+DATA_DIR = Path("malimg")   # root folder after unzipping the Kaggle dataset
+CHECKPOINT = Path("best_model.pth")
+LOG_FILE = Path("training_log.csv")
 
-DATA_DIR    = Path("malimg")   # root folder after unzipping the Kaggle dataset
-CHECKPOINT  = Path("best_model.pth")
-LOG_FILE    = Path("training_log.csv")
-
-BATCH_SIZE  = 32
+BATCH_SIZE = 32
 NUM_WORKERS = 4       # parallel data loading; set to 0 on Windows if you get errors
-LR_HEAD     = 1e-3    # learning rate for stage 1 (head only)
-LR_FULL     = 1e-4    # learning rate for stage 2 (full network)
-EPOCHS_S1   = 5       # stage 1 epochs
-EPOCHS_S2   = 15      # stage 2 epochs
-SEED        = 42
-
-# ── Device ────────────────────────────────────────────────────────────────────
+LR_HEAD = 1e-3    # learning rate for stage 1 (head only)
+LR_FULL = 1e-4    # learning rate for stage 2 (full network)
+EPOCHS_S1 = 5       # stage 1 epochs
+EPOCHS_S2 = 15      # stage 2 epochs
+SEED = 42
 
 torch.manual_seed(SEED)
 DEVICE = (
