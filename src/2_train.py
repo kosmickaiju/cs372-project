@@ -11,7 +11,7 @@ from torch.utils.data import DataLoader
 from torchvision import datasets, models, transforms
 from tqdm import tqdm
 
-DATA_DIR = Path("malimg") # root folder after unzipping the Kaggle dataset
+DATA_DIR = Path("malimg_dataset") # root folder after unzipping the Kaggle dataset
 CHECKPOINT = Path("best_model.pth")
 LOG_FILE = Path("training_log.csv")
 
