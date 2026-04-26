@@ -7,8 +7,9 @@ The simplest way to run this project is to upload the MalwareClassifier.ipynb Ju
 Demo Video:
 Technical Walkthrough: 
 ## Evaluation
-**Baseline Accuracy:** 
-**ResNet Accuracy:** 0.984
-**(Macro) Precision:** 0.947
-**(Macro) Recall:** 0.951
+**Baseline Test Accuracy:** 0.3093 \
+**Baseline Validation Accuracy:** 0.3185 \
+**ResNet Accuracy:** 0.984 \
+**(Macro) Precision:** 0.947 \
+**(Macro) Recall:** 0.951 \
 **(Macro) F1 Score:** 0.949
