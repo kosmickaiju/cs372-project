@@ -40,7 +40,7 @@ from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget
 
 # ── Config ────────────────────────────────────────────────────────────────────
 
-DATA_DIR   = Path("data")
+DATA_DIR   = Path("malimg")
 CHECKPOINT = Path("best_model.pth")
 IMG_SIZE   = (224, 224)
 GRADCAM_OUT = Path("gradcam_outputs")
@@ -103,6 +103,7 @@ def binary_to_image(binary_data: bytes, size: tuple = IMG_SIZE) -> Image.Image:
 def preprocess_image(img: Image.Image) -> torch.Tensor:
     """Normalize a PIL image into a model-ready tensor."""
     transform = transforms.Compose([
+        transforms.Resize((224, 224)),
         transforms.ToTensor(),
         transforms.Normalize(IMAGENET_MEAN, IMAGENET_STD),
     ])
