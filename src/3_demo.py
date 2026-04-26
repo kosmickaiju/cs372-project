@@ -13,7 +13,7 @@ from pytorch_grad_cam.utils.image import show_cam_on_image
 from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget
 
 # config
-DATA_DIR = Path("malimg")
+DATA_DIR = Path("malimg_dataset")
 CHECKPOINT = Path("best_model.pth")
 IMG_SIZE = (224, 224)
 GRADCAM_OUT = Path("gradcam_outputs")
