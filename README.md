@@ -1,6 +1,6 @@
 # Malware Family Classification w/ ResNet
 ## What It Does
-The goal of this project is to classify malware families by converting binary executables into grayscale images (where each byte is a pixel), then fine-tuning a ResNet CNN such that it is able to. After training the model, GradCAM analysis is done on the model to determine which pixels the model weighted more heavily when making its prediction.
+The inspiration from this project comes from the work of The goal of this project is to classify malware families by converting binary executables into grayscale images (where each byte is a pixel), then fine-tuning a ResNet CNN such that it is able to. After training the model, GradCAM analysis is done on the model to determine which pixels the model weighted more heavily when making its prediction.
 ## Quick Start
 The simplest way to run this project is to upload the MalwareClassifier.ipynb Jupyter notebook to Google Colab (or an equivalent environment) and simply run the notebook cells from top to bottom. The notebook contains a cell that will pull the GitHub repository containing all of the necessary scripts for the project. After pulling the repo, you will be prompted to upload your Kaggle token in order to set up the Kaggle API and download the MALIMG dataset. To do so, go to your Kaggle account (or make one if you do not already have one), click on your profile picture and go to Settings, scroll to the API section and click "Create New Token", then upload your kaggle.json file to the notebook using the upload cell.
 ## Video Links
