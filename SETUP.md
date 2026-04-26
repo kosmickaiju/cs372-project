@@ -3,7 +3,7 @@
 ## Repository Structure
 
 ```
-your-repo/
+malware-binary-visualization/
 ├── src/
 │   ├── 2_train.py             # ResNet-50 fine-tuning
 │   └── 3_demo.py              # GradCAM export + Gradio web demo
