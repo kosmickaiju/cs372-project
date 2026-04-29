@@ -169,7 +169,6 @@ def evaluate_test_set(model, baseline: dict):
     macro_prec = precision_score(all_labels, all_preds, average="macro", zero_division=0)
     macro_rec = recall_score(all_labels, all_preds, average="macro", zero_division=0)
     macro_f1 = f1_score(all_labels, all_preds, average="macro", zero_division=0)
-    throughput = total / elapsed   # images per second
 
     print(f"Majority-class baseline acc: {baseline['baseline_test_acc']:.4f}" f"({baseline['baseline_test_acc']*100:.2f}%)")
     print(f"ResNet-50 test accuracy: {test_acc:.4f}  ({test_acc*100:.2f}%)")
@@ -177,7 +176,6 @@ def evaluate_test_set(model, baseline: dict):
     print(f"Macro precision: {macro_prec:.4f}")
     print(f"Macro recall: {macro_rec:.4f}")
     print(f"Macro F1: {macro_f1:.4f}")
-    print(f"Inference throughput: {throughput:.1f} images/sec")
     print(f"Improvement over baseline: " f"+{(test_acc - baseline['baseline_test_acc'])*100:.2f} pp")
 
     print("Per-class breakdown:")

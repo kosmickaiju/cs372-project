@@ -1,0 +1,5 @@
+# AI and External API Attribution
+## AI Usage 
+I utilized Claude Sonnet 4.6 to aid my development process during this project. In particular, I utilized the AI for help in determining how to fine-tune the ResNet CNN, 
+## External APIs
+For this project, I utilized the Kaggle API in order to pull and use the MALIMG dataset directly from Kaggle without the need to download the dataset locally. In order to pull the dataset and thus run the notebook, you must have a Kaggle account. The notebook will prompt you to enter your Kaggle username and API token; to receive an API token, log in to your Kaggle account, navigate to Settings, scroll to the "Generate New Token" option, and copy and paste the value Kaggle generates for you into the prompt then press Enter. The notebook will pull the dataset, verify that it has downloaded properly, and run as intended after completing these steps.
