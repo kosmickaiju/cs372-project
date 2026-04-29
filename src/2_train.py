@@ -40,6 +40,12 @@ train_dataset = datasets.ImageFolder(DATA_DIR / "train", transform=train_transfo
 val_dataset   = datasets.ImageFolder(DATA_DIR / "val",   transform=eval_transforms)
 test_dataset  = datasets.ImageFolder(DATA_DIR / "test",  transform=eval_transforms)
 
+total = len(train_dataset) + len(val_dataset) + len(test_dataset)
+print(f'Train: {len(train_dataset):>5} images  ({len(train_dataset)/total*100:.1f}%)')
+print(f'Val: {len(val_dataset):>5} images  ({len(val_dataset)/total*100:.1f}%)')
+print(f'Test: {len(test_dataset):>5} images  ({len(test_dataset)/total*100:.1f}%)')
+print(f'Total: {total:>5} images')
+
 train_loader = DataLoader(train_dataset, batch_size=BATCH_SIZE, shuffle=True, num_workers=NUM_WORKERS, pin_memory=True)
 val_loader = DataLoader(val_dataset,   batch_size=BATCH_SIZE, shuffle=False, num_workers=NUM_WORKERS, pin_memory=True)
 test_loader = DataLoader(test_dataset,  batch_size=BATCH_SIZE, shuffle=False, num_workers=NUM_WORKERS, pin_memory=True)
